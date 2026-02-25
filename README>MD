@@ -1,0 +1,14 @@
+### SEMANTICS 
+
+SEMANTICS provide mwaning to our layouts
+-Divs is used for partioning but does not provide intent in its meaaning
+-This is important bcx of SEO
+
+HTML provides the following
+Header : Top part of the page
+-ASIDE : sides of the page
+-MAIN : MAIN CONTENT
+-FOOTER : FINAL CONTENT AT THE BOTTOM OF THE PAGE
+-NAV : Navigation
+-ARTICLE : Directly below the content
+-SECTION : Similar to divs ndicate a grouped partion
